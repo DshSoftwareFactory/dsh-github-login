@@ -1,6 +1,6 @@
 {
-  "name": "@louisremi/dsh-github-login",
-  "version": "0.1.1",
+  "name": "@dsh-software-factory/dsh-github-login",
+  "version": "0.2.0",
   "description": "DeepSeek Harness plugin: sign in to dsh web with a Login with GitHub button for an allowlisted set of GitHub users, next to dsh's own token and remote login.",
   "keywords": [
     "deepseek-harness",
@@ -17,12 +17,12 @@
   "author": "louisremi",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/louisremi/dsh-github-login.git"
+    "url": "git+https://github.com/DshSoftwareFactory/dsh-github-login.git"
   },
   "bugs": {
-    "url": "https://github.com/louisremi/dsh-github-login/issues"
+    "url": "https://github.com/DshSoftwareFactory/dsh-github-login/issues"
   },
-  "homepage": "https://github.com/louisremi/dsh-github-login#readme",
+  "homepage": "https://github.com/DshSoftwareFactory/dsh-github-login#readme",
   "type": "module",
   "exports": {
     ".": "./dist/index.js",

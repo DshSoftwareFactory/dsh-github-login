@@ -15,7 +15,7 @@ interface GitHubLoginModuleLoader {
 }
 
 (window as unknown as { __ModuleLoader__: GitHubLoginModuleLoader }).__ModuleLoader__.load({
-  id: '@louisremi/dsh-github-login',
+  id: '@dsh-software-factory/dsh-github-login',
   factory(require: (specifier: string) => unknown) {
     const React = require('react') as {
       createElement(type: unknown, props?: unknown, ...children: unknown[]): unknown;
