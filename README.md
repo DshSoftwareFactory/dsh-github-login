@@ -1,10 +1,10 @@
-# @louisremi/dsh-github-login
+# @dsh-software-factory/dsh-github-login
 
 Sign in to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
 `dsh web` with a **"Login with GitHub"** button backed by a **GitHub App**
 (OAuth 2.0 + PKCE `S256`) for an allowlisted set of GitHub users, alongside
 dsh's native launch-token / QR / device-pairing login and
-[`@louisremi/dsh-oidc-login`](https://github.com/louisremi/dsh-oidc-login).
+[`@dsh-software-factory/dsh-oidc-login`](https://github.com/DshSoftwareFactory/dsh-oidc-login).
 - **Zero repository permissions, no installation, no private key.** The GitHub
   App only needs its `Client ID` and a `Client Secret`. The user OAuth access
   token is used once to call `GET /user`, then revoked at GitHub
@@ -23,6 +23,23 @@ dsh's native launch-token / QR / device-pairing login and
   closed**.
 - Zero runtime dependencies (`fetch` + `node:crypto`). Requires dsh ≥
   `0.2.3-alpha.2`.
+
+## Install
+
+```sh
+dsh plugin --profile web add @dsh-software-factory/dsh-github-login
+```
+
+### Coming from `@louisremi/dsh-github-login`
+
+The package had that name up to 0.1.1. Replace it instead of adding the new one next to it, which would load the plugin twice:
+
+```sh
+dsh plugin --profile web remove @louisremi/dsh-github-login
+dsh plugin --profile web add @dsh-software-factory/dsh-github-login
+```
+
+Then restart the Harness. The plugin's id in `cordis.patch.yml` is unchanged, so your settings still apply.
 
 ## Creating the GitHub App
 
